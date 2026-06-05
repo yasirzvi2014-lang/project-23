@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Objects and Arrays</h2>
+
+<p id="obj"></p>
+<p id="arr"></p>
+<p id="join"></p>
+<p id="pop"></p>
+
+<script>
+var student = {
+    name: "Yasir",
+    grade: 10,
+    school: "High School"
+};
+
+document.getElementById("obj").innerHTML =
+student.name + " - Grade " + student.grade;
+
+var fruits = ["Apple", "Banana", "Orange", "Mango"];
+
+document.getElementById("arr").innerHTML = fruits[1];
+
+document.getElementById("join").innerHTML = fruits.join(", ");
+
+fruits.pop();
+
+document.getElementById("pop").innerHTML = fruits.join(", ");
+</script>
+
+</body>
+</html>
